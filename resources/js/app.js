@@ -15,6 +15,18 @@ import { ZiggyVue } from '../../vendor/tightenco/ziggy';
 
 const appName = import.meta.env.VITE_APP_NAME || 'Laravel';
 
+// جلسة منتهية أو تعارض CSRF: إعادة تحميل لاستلام صفحة وكوكي جديدين
+document.addEventListener(
+    'inertia:invalid',
+    (event) => {
+        if (event.detail.response?.status === 419) {
+            event.preventDefault();
+            window.location.reload();
+        }
+    },
+    false,
+);
+
 createInertiaApp({
     title: (title) => `${title} - ${appName}`,
     resolve: (name) =>
