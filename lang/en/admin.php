@@ -1,0 +1,32 @@
+<?php
+
+return [
+    'permissions_matrix_title' => 'Role permissions matrix',
+    'permissions_matrix_hint' => 'Toggle permissions per role. Changes are saved to the role–permission pivot table.',
+    'permissions_autosave_hint' => 'Each change is saved immediately — no save button required.',
+    'permissions_search_label' => 'Search permissions',
+    'permissions_search_placeholder' => 'Filter by permission code, label, or abbreviation…',
+    'permissions_save_error' => 'Could not save. Please try again.',
+    'role_column' => 'Role',
+    'select_row' => 'All permissions for this role',
+    'select_module' => 'All roles for this module',
+    'permission_abbr' => 'Permission',
+    'save_matrix' => 'Save matrix',
+    'invalid_role_in_matrix' => 'Invalid role id in matrix.',
+    'module' => [
+        'drivers' => 'Drivers',
+        'vehicles' => 'Vehicles',
+        'customers' => 'Customers',
+        'trips' => 'Trips',
+        'accounting' => 'Accounting',
+        'invoices' => 'Invoices',
+        'other' => 'Other',
+        'users' => 'Users',
+        'roles' => 'Roles',
+        'expenses' => 'Expenses',
+        'cargo_types' => 'Cargo types',
+        'dashboard' => 'Dashboard',
+        'reports' => 'Reports',
+        'accounting_periods' => 'Accounting periods',
+    ],
+];

@@ -1,0 +1,32 @@
+<?php
+
+return [
+    'permissions_matrix_title' => 'مصفوفة صلاحيات الأدوار',
+    'permissions_matrix_hint' => 'حدّد أو ألغِ الصلاحيات لكل دور. التغييرات تُحفظ في جدول ربط الأدوار بالصلاحيات.',
+    'permissions_autosave_hint' => 'يُحفظ كل تغيير فوراً — لا يوجد زر حفظ.',
+    'permissions_search_label' => 'بحث في الصلاحيات',
+    'permissions_search_placeholder' => 'تصفية بالرمز أو الاسم أو الاختصار…',
+    'permissions_save_error' => 'تعذّر الحفظ. حاول مرة أخرى.',
+    'role_column' => 'الدور',
+    'select_row' => 'كل الصلاحيات لهذا الدور',
+    'select_module' => 'كل الأدوار لهذا القسم',
+    'permission_abbr' => 'صلاحية',
+    'save_matrix' => 'حفظ المصفوفة',
+    'invalid_role_in_matrix' => 'معرّف دور غير صالح في المصفوفة.',
+    'module' => [
+        'drivers' => 'السائقون',
+        'vehicles' => 'المركبات',
+        'customers' => 'العملاء',
+        'trips' => 'الرحلات',
+        'accounting' => 'المحاسبة',
+        'invoices' => 'الفواتير',
+        'other' => 'أخرى',
+        'users' => 'المستخدمون',
+        'roles' => 'الأدوار',
+        'expenses' => 'المصاريف',
+        'cargo_types' => 'أنواع الشحن',
+        'dashboard' => 'لوحة التحكم',
+        'reports' => 'التقارير',
+        'accounting_periods' => 'فترات محاسبية',
+    ],
+];
