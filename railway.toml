@@ -1,0 +1,12 @@
+# Railway — اربط المستودع؛ يُكتشف Dockerfile تلقائياً
+# أضف المتغيرات في Railway → Variables: APP_KEY، APP_URL، DATABASE_URL أو DB_*
+# https://docs.railway.com/deploy/dockerfiles
+
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+healthcheckPath = "/up"
+healthcheckTimeout = 300
+restartPolicyType = "on_failure"

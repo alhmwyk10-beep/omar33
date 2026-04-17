@@ -1,0 +1,22 @@
+# Render Blueprint — ربط المستودع ثم: New → Blueprint → اختر هذا الملف
+# https://render.com/docs/blueprint-spec
+#
+# أضف يدوياً في لوحة Render → Environment:
+#   APP_KEY      (php artisan key:generate --show)
+#   APP_URL      (رابط الخدمة بعد النشر، مثل https://omae33-web.onrender.com)
+#   DATABASE_URL أو DB_*  إذا أنشأت قاعدة Postgres من لوحة Render
+
+services:
+  - type: web
+    name: omae33-web
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /up
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: "false"
+      - key: LOG_CHANNEL
+        value: stderr
